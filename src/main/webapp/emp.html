@@ -1,0 +1,162 @@
+<!--  
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Employee Registration Form</title>
+</head>
+<body>
+
+<form action="send">
+    
+      First Name:<input type="text" name="fname"><br><br>
+      Last Name: <input type="text"name="lname"><br><br>
+      Location: <input type="text" name="loction"><br><br>
+       Mobile Number: <input type="tel" name="mobile" pattern="[0-9]{10}" placeholder="10-digit number"><br><br>
+
+      Age : <input type="number" name="age"><br><br>
+      Gender: <select name="gender">
+             <option value="">--Select--</option>
+             <option value="male">Male</option>
+             <option value="female">Female</option>
+             <option value="other">Other</option>
+         </select><br><br>
+      
+      Position : <input type="text"name="position"><br><br>
+      Year of Passing : <input type="number" name="yop"><br><br>
+           <input type="submit" value="submit">
+    </form>
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Registration Form</title>
+    <style>
+        /* General body styling */
+        /*body {
+            font-family: Arial, sans-serif;
+            background-image: url("images/capgemini.jpg") ;
+            
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            
+        }*/
+        
+        body {
+    font-family: Arial, sans-serif;
+    background-image: url("images/capagemini.jpg"); /* your image path */
+    background-repeat: no-repeat;                   /* prevents repetition */
+    background-position: center center;            /* centers image */
+    background-size: cover;                        /* makes image cover full screen */
+    background-attachment: fixed;                  /* optional: keeps image fixed on scroll */
+    height: 100vh;
+    width: 100vw;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+        
+        
+       
+
+        /* Form container */
+        .form-container {
+            background: #ffffff;
+            padding: 30px 40px;
+            border-radius: 10px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+            width: 400px;
+        }
+
+        .form-container h2 {
+            text-align: center;
+            margin-bottom: 25px;
+            color: #333;
+        }
+
+        /* Form fields */
+        .form-container label {
+            display: block;
+            margin-bottom: 5px;
+            color: #555;
+            font-weight: bold;
+        }
+
+        .form-container input,
+        .form-container select {
+            width: 100%;
+            padding: 10px 12px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            box-sizing: border-box;
+            font-size: 14px;
+        }
+
+        /* Submit button */
+        .form-container button {
+            width: 100%;
+            padding: 12px;
+            background-color: #4CAF50;
+            border: none;
+            color: white;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .form-container button:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+
+<div class="form-container">
+    <h2>User Registration</h2>
+    <form action="send" method="post">
+        <label for="fname">First Name</label>
+        <input type="text" id="fname" name="fname" placeholder="Enter first name" required>
+
+        <label for="lname">Last Name</label>
+        <input type="text" id="lname" name="lname" placeholder="Enter last name" required>
+
+        <label for="location">Location</label>
+        <input type="text" id="location" name="location" placeholder="Enter location" required>
+
+        <label for="mobile">Mobile Number</label>
+        <input type="text" id="mobile" name="mobile" placeholder="Enter mobile number" required>
+
+        <label for="age">Age</label>
+        <input type="number" id="age" name="age" placeholder="Enter age" required>
+
+        <label for="gender">Gender</label>
+        <select id="gender" name="gender" required>
+            <option value="">Select gender</option>
+            <option value="Male">Male</option>
+            <option value="Female">Female</option>
+            <option value="Other">Other</option>
+        </select>
+
+        <label for="position">Position</label>
+        <input type="text" id="position" name="position" placeholder="Enter position" required>
+
+        <label for="yop">Year of Passing</label>
+        <input type="number" id="yop" name="yop" placeholder="Enter year of passing" required>
+
+        <button type="submit">Submit</button>
+    </form>
+</div>
+
+</body>
+</html>
